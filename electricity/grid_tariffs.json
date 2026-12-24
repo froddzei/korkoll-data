@@ -1,0 +1,61 @@
+{
+  "updated": "2026-12-23",
+  "comment": "Rörlig överföringsavgift hos nätägare med förval i appen, öre/kWh inkl. moms, från nätägarens egen prislista. Fasta avgifter är inte med. En period gäller tills nästa börjar; tidigare perioder tas aldrig bort (historiken räknas på dem). Se tools/MANADSJOBB.md.",
+  "tariffs": [
+    {
+      "id": "vattenfall-t4",
+      "operatorName": "Vattenfall Eldistribution",
+      "tariffName": "Tidstariff T4",
+      "type": "TIME_OF_USE",
+      "peakMonths": [11, 12, 1, 2, 3],
+      "peakStartHour": 6,
+      "peakEndHour": 22,
+      "periods": [
+        {
+          "from": "2025-01-01",
+          "peakOre": 67.0,
+          "offPeakOre": 26.8,
+          "holidaysOffPeak": false,
+          "source": "Vattenfall Eldistribution, Säkringsabonnemang 2025 Privat (pdf). Helgdagar måndag–fredag räknas som högpristid. Läst 2026-12-23."
+        },
+        {
+          "from": "2026-01-01",
+          "peakOre": 76.5,
+          "offPeakOre": 30.5,
+          "holidaysOffPeak": true,
+          "source": "Vattenfall Eldistribution, Säkringsabonnemang 2026 Privat (pdf). Helgdagar räknas som övrig tid. Läst 2026-12-23."
+        },
+        {
+          "from": "2027-01-01",
+          "peakOre": 80.0,
+          "offPeakOre": 32.0,
+          "holidaysOffPeak": true,
+          "source": "Vattenfall Eldistribution, Säkringsabonnemang 2027 Privat (pdf). Helgdagar räknas som övrig tid. Läst 2026-12-23."
+        }
+      ]
+    },
+    {
+      "id": "vattenfall-e4",
+      "operatorName": "Vattenfall Eldistribution",
+      "tariffName": "Enkeltariff E4",
+      "type": "SINGLE",
+      "periods": [
+        {
+          "from": "2025-01-01",
+          "singleOre": 39.0,
+          "source": "Vattenfall Eldistribution, Säkringsabonnemang 2025 Privat (pdf). Läst 2026-12-23."
+        },
+        {
+          "from": "2026-01-01",
+          "singleOre": 44.5,
+          "source": "Vattenfall Eldistribution, Säkringsabonnemang 2026 Privat (pdf). Läst 2026-12-23."
+        },
+        {
+          "from": "2027-01-01",
+          "singleOre": 46.5,
+          "source": "Vattenfall Eldistribution, Säkringsabonnemang 2027 Privat (pdf). Läst 2026-12-23."
+        }
+      ]
+    }
+  ]
+}

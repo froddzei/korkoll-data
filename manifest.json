@@ -1,0 +1,26 @@
+{
+  "format": 1,
+  "published": "2026-12-23",
+  "files": {
+    "fuel/tax_changes.json": {
+      "sha256": "5ee0a5673c2c01505e736155dee10af13c80d680d6678ef092d05808e7fd5f3f",
+      "bytes": 1760
+    },
+    "fuel/oil_outlook.json": {
+      "sha256": "ee603a4266574dd9f2bf62af7ccb755f1e8c77e25c4b3be7aaff8b4b793ac9d3",
+      "bytes": 1873
+    },
+    "electricity/tax_rates.json": {
+      "sha256": "eab6cb5df0e76395797e122f058f8f52065a4ae04d860690e0d77d1c06a84075",
+      "bytes": 2022
+    },
+    "electricity/outlook.json": {
+      "sha256": "5366802b3a4cbba235a88a8d2fbac27271de46fc7133d5952403e9692a81e0cb",
+      "bytes": 11099
+    },
+    "electricity/grid_tariffs.json": {
+      "sha256": "dd8acbf67ddb1a9dbdcd8b673338b8caf59f440d4cb6fc86edd46239b7b673fb",
+      "bytes": 2236
+    }
+  }
+}

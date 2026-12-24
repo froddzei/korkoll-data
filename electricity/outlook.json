@@ -1,0 +1,524 @@
+{
+  "created": "2026-12-23",
+  "source": "Energimyndigheten/SCB, Elpriser och elavtal (EN0301): rörligt månadspris, villa med elvärme",
+  "dataFrom": "2013-04",
+  "dataTo": "2026-11",
+  "areas": {
+    "SE1": {
+      "offsetOre": 13.9,
+      "offsetMonths": 47,
+      "longLevelOre": 44.6,
+      "season": [
+        1.05,
+        1.005,
+        0.959,
+        0.945,
+        0.934,
+        0.925,
+        0.951,
+        1.005,
+        1.022,
+        1.044,
+        1.094,
+        1.085
+      ],
+      "spread": [
+        {
+          "months": 1,
+          "trailingWeight": 0.05,
+          "low": 0.604,
+          "mid": 1.0,
+          "high": 1.684,
+          "maeOre": 14.2,
+          "samples": 111
+        },
+        {
+          "months": 2,
+          "trailingWeight": 0.1,
+          "low": 0.51,
+          "mid": 1.0,
+          "high": 1.914,
+          "maeOre": 18.0,
+          "samples": 110
+        },
+        {
+          "months": 3,
+          "trailingWeight": 0.15,
+          "low": 0.492,
+          "mid": 1.0,
+          "high": 2.126,
+          "maeOre": 18.4,
+          "samples": 109
+        },
+        {
+          "months": 4,
+          "trailingWeight": 0.2,
+          "low": 0.485,
+          "mid": 1.0,
+          "high": 2.29,
+          "maeOre": 18.2,
+          "samples": 108
+        },
+        {
+          "months": 5,
+          "trailingWeight": 0.25,
+          "low": 0.449,
+          "mid": 1.0,
+          "high": 2.295,
+          "maeOre": 19.8,
+          "samples": 107
+        },
+        {
+          "months": 6,
+          "trailingWeight": 0.3,
+          "low": 0.435,
+          "mid": 1.0,
+          "high": 2.463,
+          "maeOre": 20.8,
+          "samples": 106
+        },
+        {
+          "months": 7,
+          "trailingWeight": 0.35,
+          "low": 0.467,
+          "mid": 1.0,
+          "high": 2.511,
+          "maeOre": 20.7,
+          "samples": 105
+        },
+        {
+          "months": 8,
+          "trailingWeight": 0.4,
+          "low": 0.454,
+          "mid": 1.0,
+          "high": 2.555,
+          "maeOre": 22.1,
+          "samples": 104
+        },
+        {
+          "months": 9,
+          "trailingWeight": 0.45,
+          "low": 0.463,
+          "mid": 1.0,
+          "high": 2.613,
+          "maeOre": 21.1,
+          "samples": 103
+        },
+        {
+          "months": 10,
+          "trailingWeight": 0.5,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.838,
+          "maeOre": 21.2,
+          "samples": 102
+        },
+        {
+          "months": 11,
+          "trailingWeight": 0.55,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.549,
+          "maeOre": 21.9,
+          "samples": 101
+        },
+        {
+          "months": 12,
+          "trailingWeight": 0.6,
+          "low": 0.452,
+          "mid": 1.0,
+          "high": 2.765,
+          "maeOre": 21.6,
+          "samples": 100
+        }
+      ]
+    },
+    "SE2": {
+      "offsetOre": 14.1,
+      "offsetMonths": 47,
+      "longLevelOre": 48.9,
+      "season": [
+        1.059,
+        1.014,
+        0.957,
+        0.948,
+        0.948,
+        0.935,
+        0.954,
+        1.006,
+        1.026,
+        1.033,
+        1.063,
+        1.07
+      ],
+      "spread": [
+        {
+          "months": 1,
+          "trailingWeight": 0.05,
+          "low": 0.604,
+          "mid": 1.0,
+          "high": 1.684,
+          "maeOre": 14.1,
+          "samples": 111
+        },
+        {
+          "months": 2,
+          "trailingWeight": 0.1,
+          "low": 0.51,
+          "mid": 1.0,
+          "high": 1.914,
+          "maeOre": 17.7,
+          "samples": 110
+        },
+        {
+          "months": 3,
+          "trailingWeight": 0.15,
+          "low": 0.492,
+          "mid": 1.0,
+          "high": 2.126,
+          "maeOre": 17.9,
+          "samples": 109
+        },
+        {
+          "months": 4,
+          "trailingWeight": 0.2,
+          "low": 0.485,
+          "mid": 1.0,
+          "high": 2.29,
+          "maeOre": 17.8,
+          "samples": 108
+        },
+        {
+          "months": 5,
+          "trailingWeight": 0.25,
+          "low": 0.449,
+          "mid": 1.0,
+          "high": 2.295,
+          "maeOre": 20.1,
+          "samples": 107
+        },
+        {
+          "months": 6,
+          "trailingWeight": 0.3,
+          "low": 0.435,
+          "mid": 1.0,
+          "high": 2.463,
+          "maeOre": 21.1,
+          "samples": 106
+        },
+        {
+          "months": 7,
+          "trailingWeight": 0.35,
+          "low": 0.467,
+          "mid": 1.0,
+          "high": 2.511,
+          "maeOre": 20.9,
+          "samples": 105
+        },
+        {
+          "months": 8,
+          "trailingWeight": 0.4,
+          "low": 0.454,
+          "mid": 1.0,
+          "high": 2.555,
+          "maeOre": 22.0,
+          "samples": 104
+        },
+        {
+          "months": 9,
+          "trailingWeight": 0.45,
+          "low": 0.463,
+          "mid": 1.0,
+          "high": 2.613,
+          "maeOre": 21.5,
+          "samples": 103
+        },
+        {
+          "months": 10,
+          "trailingWeight": 0.5,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.838,
+          "maeOre": 21.7,
+          "samples": 102
+        },
+        {
+          "months": 11,
+          "trailingWeight": 0.55,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.549,
+          "maeOre": 22.1,
+          "samples": 101
+        },
+        {
+          "months": 12,
+          "trailingWeight": 0.6,
+          "low": 0.452,
+          "mid": 1.0,
+          "high": 2.765,
+          "maeOre": 22.2,
+          "samples": 100
+        }
+      ]
+    },
+    "SE3": {
+      "offsetOre": 14.7,
+      "offsetMonths": 47,
+      "longLevelOre": 82.8,
+      "season": [
+        1.065,
+        1.035,
+        0.98,
+        0.929,
+        0.915,
+        0.911,
+        0.928,
+        1.0,
+        1.038,
+        1.048,
+        1.086,
+        1.09
+      ],
+      "spread": [
+        {
+          "months": 1,
+          "trailingWeight": 0.05,
+          "low": 0.604,
+          "mid": 1.0,
+          "high": 1.684,
+          "maeOre": 20.1,
+          "samples": 111
+        },
+        {
+          "months": 2,
+          "trailingWeight": 0.1,
+          "low": 0.51,
+          "mid": 1.0,
+          "high": 1.914,
+          "maeOre": 24.9,
+          "samples": 110
+        },
+        {
+          "months": 3,
+          "trailingWeight": 0.15,
+          "low": 0.492,
+          "mid": 1.0,
+          "high": 2.126,
+          "maeOre": 22.9,
+          "samples": 109
+        },
+        {
+          "months": 4,
+          "trailingWeight": 0.2,
+          "low": 0.485,
+          "mid": 1.0,
+          "high": 2.29,
+          "maeOre": 26.9,
+          "samples": 108
+        },
+        {
+          "months": 5,
+          "trailingWeight": 0.25,
+          "low": 0.449,
+          "mid": 1.0,
+          "high": 2.295,
+          "maeOre": 29.8,
+          "samples": 107
+        },
+        {
+          "months": 6,
+          "trailingWeight": 0.3,
+          "low": 0.435,
+          "mid": 1.0,
+          "high": 2.463,
+          "maeOre": 31.0,
+          "samples": 106
+        },
+        {
+          "months": 7,
+          "trailingWeight": 0.35,
+          "low": 0.467,
+          "mid": 1.0,
+          "high": 2.511,
+          "maeOre": 31.0,
+          "samples": 105
+        },
+        {
+          "months": 8,
+          "trailingWeight": 0.4,
+          "low": 0.454,
+          "mid": 1.0,
+          "high": 2.555,
+          "maeOre": 30.2,
+          "samples": 104
+        },
+        {
+          "months": 9,
+          "trailingWeight": 0.45,
+          "low": 0.463,
+          "mid": 1.0,
+          "high": 2.613,
+          "maeOre": 30.7,
+          "samples": 103
+        },
+        {
+          "months": 10,
+          "trailingWeight": 0.5,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.838,
+          "maeOre": 31.2,
+          "samples": 102
+        },
+        {
+          "months": 11,
+          "trailingWeight": 0.55,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.549,
+          "maeOre": 30.6,
+          "samples": 101
+        },
+        {
+          "months": 12,
+          "trailingWeight": 0.6,
+          "low": 0.452,
+          "mid": 1.0,
+          "high": 2.765,
+          "maeOre": 31.9,
+          "samples": 100
+        }
+      ]
+    },
+    "SE4": {
+      "offsetOre": 15.4,
+      "offsetMonths": 47,
+      "longLevelOre": 98.8,
+      "season": [
+        1.036,
+        1.013,
+        0.969,
+        0.924,
+        0.936,
+        0.968,
+        0.975,
+        1.006,
+        1.028,
+        1.034,
+        1.062,
+        1.061
+      ],
+      "spread": [
+        {
+          "months": 1,
+          "trailingWeight": 0.05,
+          "low": 0.604,
+          "mid": 1.0,
+          "high": 1.684,
+          "maeOre": 21.9,
+          "samples": 111
+        },
+        {
+          "months": 2,
+          "trailingWeight": 0.1,
+          "low": 0.51,
+          "mid": 1.0,
+          "high": 1.914,
+          "maeOre": 26.6,
+          "samples": 110
+        },
+        {
+          "months": 3,
+          "trailingWeight": 0.15,
+          "low": 0.492,
+          "mid": 1.0,
+          "high": 2.126,
+          "maeOre": 25.4,
+          "samples": 109
+        },
+        {
+          "months": 4,
+          "trailingWeight": 0.2,
+          "low": 0.485,
+          "mid": 1.0,
+          "high": 2.29,
+          "maeOre": 27.9,
+          "samples": 108
+        },
+        {
+          "months": 5,
+          "trailingWeight": 0.25,
+          "low": 0.449,
+          "mid": 1.0,
+          "high": 2.295,
+          "maeOre": 30.5,
+          "samples": 107
+        },
+        {
+          "months": 6,
+          "trailingWeight": 0.3,
+          "low": 0.435,
+          "mid": 1.0,
+          "high": 2.463,
+          "maeOre": 31.2,
+          "samples": 106
+        },
+        {
+          "months": 7,
+          "trailingWeight": 0.35,
+          "low": 0.467,
+          "mid": 1.0,
+          "high": 2.511,
+          "maeOre": 32.7,
+          "samples": 105
+        },
+        {
+          "months": 8,
+          "trailingWeight": 0.4,
+          "low": 0.454,
+          "mid": 1.0,
+          "high": 2.555,
+          "maeOre": 33.3,
+          "samples": 104
+        },
+        {
+          "months": 9,
+          "trailingWeight": 0.45,
+          "low": 0.463,
+          "mid": 1.0,
+          "high": 2.613,
+          "maeOre": 33.0,
+          "samples": 103
+        },
+        {
+          "months": 10,
+          "trailingWeight": 0.5,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.838,
+          "maeOre": 34.4,
+          "samples": 102
+        },
+        {
+          "months": 11,
+          "trailingWeight": 0.55,
+          "low": 0.436,
+          "mid": 1.0,
+          "high": 2.549,
+          "maeOre": 35.2,
+          "samples": 101
+        },
+        {
+          "months": 12,
+          "trailingWeight": 0.6,
+          "low": 0.452,
+          "mid": 1.0,
+          "high": 2.765,
+          "maeOre": 36.8,
+          "samples": 100
+        }
+      ]
+    }
+  }
+}

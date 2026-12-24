@@ -1,0 +1,53 @@
+{
+  "updated": "2026-12-23",
+  "rates": [
+    {
+      "from": "2020-01-01",
+      "orePerKwhExclVat": 35.3,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skattesatser t.o.m. 2025 (pdf): 35,3 öre/kWh, vissa nordliga kommuner 25,7. Läst 2026-12-04."
+    },
+    {
+      "from": "2021-01-01",
+      "orePerKwhExclVat": 35.6,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skattesatser t.o.m. 2025 (pdf): 35,6 öre/kWh, vissa nordliga kommuner 26,0. Läst 2026-12-04."
+    },
+    {
+      "from": "2022-01-01",
+      "orePerKwhExclVat": 36.0,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skattesatser t.o.m. 2025 (pdf): 36,0 öre/kWh, vissa nordliga kommuner 26,4. Läst 2026-12-04."
+    },
+    {
+      "from": "2023-01-01",
+      "orePerKwhExclVat": 39.2,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skattesatser t.o.m. 2025 (pdf): 39,2 öre/kWh, vissa nordliga kommuner 29,6. Läst 2026-12-04."
+    },
+    {
+      "from": "2024-01-01",
+      "orePerKwhExclVat": 42.8,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skattesatser t.o.m. 2025 (pdf): 42,8 öre/kWh, vissa nordliga kommuner 33,2. Läst 2026-12-04."
+    },
+    {
+      "from": "2025-01-01",
+      "orePerKwhExclVat": 43.9,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Höjd skatt på el 1 januari 2025: 42,8 -> 43,9 öre/kWh, avdrag 9,6 öre i vissa kommuner. Läst 2026-12-04."
+    },
+    {
+      "from": "2026-01-01",
+      "orePerKwhExclVat": 36.0,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skatt på el: 36,0 öre/kWh för 2026, avdrag 9,6 öre i vissa nordliga kommuner. Läst 2026-12-04."
+    },
+    {
+      "from": "2027-01-01",
+      "orePerKwhExclVat": 36.2,
+      "northReductionOre": 9.6,
+      "source": "Skatteverket, Skatt på el: 36,2 öre/kWh för 2027, avdrag 9,6 öre i vissa nordliga kommuner. Läst 2026-12-23. (Förslaget i prop. 2026/27:34 om 36,0 öre från 1 feb 2027 är inte beslutat och inte med.)"
+    }
+  ]
+}
