@@ -5,7 +5,7 @@ Appen **KörKoll** (el eller bensin – vad kostar milen?) och dess öppna dataf
 ## Ladda ner appen
 
 <!-- appen -->
-[Ladda ner KörKoll 0.2.0](https://github.com/froddzei/korkoll-data/raw/main/app/korkoll-2.apk)
+[Ladda ner KörKoll 0.2.1](https://github.com/froddzei/korkoll-data/raw/main/app/korkoll-3.apk)
 <!-- /appen -->
 
 För Android 8 och nyare. Gratis, utan reklam och utan konto. Öppna filen när den laddats ner och tillåt
